@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Food Explorer - No JavaScript</title>
+<link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<div class="app-container">
+  <div class="header">
+    <h1>🌍 Global Food Explorer</h1>
+    <p>Click any dish to see full recipe, ingredients & video tutorial!</p>
+    <div class="search-container">
+      <input type="text" class="search-bar" placeholder="Search disabled (JavaScript required)">
+    </div>
+  </div>
+  
+  <div class="content">
+    <div class="item-count">Showing 5 sample dishes</div>
+    <div class="food-grid">
+      
+      <!-- Food Card 1 -->
+      <a href="#food-1" class="food-card">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&h=250&fit=crop" alt="Chicken Shawarma" class="food-image">
+        <div class="food-info">
+          <h3 class="food-name">Chicken Shawarma</h3>
+          <div class="food-origin">🇱🇧 Lebanon</div>
+          <p class="food-description">Vertical-roasted chicken in pita with garlic sauce.</p>
+          <div class="food-price">$9.99</div>
+        </div>
+      </a>
+      
+      <!-- Food Card 2 -->
+      <a href="#food-2" class="food-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=250&fit=crop" alt="Classic Burger" class="food-image">
+        <div class="food-info">
+          <h3 class="food-name">Classic Burger</h3>
+          <div class="food-origin">🇺🇸 USA</div>
+          <p class="food-description">Juicy beef patty with lettuce, tomato, cheese, pickles, secret sauce.</p>
+          <div class="food-price">$12.99</div>
+        </div>
+      </a>
+      
+      <!-- Food Card 3 -->
+      <a href="#food-3" class="food-card">
+        <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&h=250&fit=crop" alt="Neapolitan Pizza" class="food-image">
+        <div class="food-info">
+          <h3 class="food-name">Neapolitan Pizza</h3>
+          <div class="food-origin">🇮🇹 Italy</div>
+          <p class="food-description">Wood-fired pizza with San Marzano tomatoes, mozzarella di bufala, and basil.</p>
+          <div class="food-price">$16.99</div>
+        </div>
+      </a>
+      
+      <!-- Food Card 4 -->
+      <a href="#food-4" class="food-card">
+        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=250&fit=crop" alt="Sushi Platter" class="food-image">
+        <div class="food-info">
+          <h3 class="food-name">Sushi Platter</h3>
+          <div class="food-origin">🇯🇵 Japan</div>
+          <p class="food-description">Fresh nigiri and maki rolls with wasabi and ginger.</p>
+          <div class="food-price">$24.99</div>
+        </div>
+      </a>
+      
+      <!-- Food Card 5 -->
+      <a href="#food-5" class="food-card">
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=250&fit=crop" alt="Tacos al Pastor" class="food-image">
+        <div class="food-info">
+          <h3 class="food-name">Tacos al Pastor</h3>
+          <div class="food-origin">🇲🇽 Mexico</div>
+          <p class="food-description">Spit-grilled pork with pineapple, onions, and cilantro.</p>
+          <div class="food-price">$10.99</div>
+        </div>
+      </a>
+      
+    </div>
+  </div>
+</div>
+
+<!-- DETAIL PANELS (Hidden by default, shown when targeted) -->
+<div id="food-1" class="detail-panel">
+  <div class="detail-content">
+    <a href="#" class="detail-close">&times;</a>
+    <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&h=400&fit=crop" alt="Chicken Shawarma">
+    <div class="detail-body">
+      <h2>Chicken Shawarma</h2>
+      <div class="detail-origin">🇱🇧 Lebanon</div>
+      <div class="detail-price">$9.99</div>
+      <div class="detail-section">
+        <h3>📋 Ingredients</h3>
+        <ul>
+          <li>Chicken thighs</li>
+          <li>Yogurt</li>
+          <li>Garlic</li>
+          <li>Lemon juice</li>
+          <li>Cumin</li>
+          <li>Paprika</li>
+          <li>Pita bread</li>
+          <li>Tahini sauce</li>
+          <li>Pickles</li>
+          <li>Tomatoes</li>
+        </ul>
+      </div>
+      <div class="detail-section">
+        <h3>👨‍🍳 Cooking Instructions</h3>
+        <div class="detail-steps">
+          1. Marinate chicken in yogurt, garlic, spices.
+          2. Layer on spit or skewers.
+          3. Roast at 400°F for 45-60 minutes.
+          4. Slice thinly.
+          5. Serve in warm pita with tahini, pickles, tomatoes.
+        </div>
+      </div>
+      <div class="detail-section">
+        <h3>🎥 Video Tutorial</h3>
+        <a href="https://www.youtube.com/watch?v=2q-REw9p0T4" class="youtube-link" target="_blank">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="food-2" class="detail-panel">
+  <div class="detail-content">
+    <a href="#" class="detail-close">&times;</a>
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=400&fit=crop" alt="Classic Burger">
+    <div class="detail-body">
+      <h2>Classic Burger</h2>
+      <div class="detail-origin">🇺🇸 USA</div>
+      <div class="detail-price">$12.99</div>
+      <div class="detail-section">
+        <h3>📋 Ingredients</h3>
+        <ul>
+          <li>Ground beef (80/20)</li>
+          <li>Brioche buns</li>
+          <li>Cheddar cheese</li>
+          <li>Lettuce</li>
+          <li>Tomato</li>
+          <li>Pickles</li>
+          <li>Mayonnaise</li>
+          <li>Ketchup</li>
+          <li>Relish</li>
+          <li>Salt & pepper</li>
+        </ul>
+      </div>
+      <div class="detail-section">
+        <h3>👨‍🍳 Cooking Instructions</h3>
+        <div class="detail-steps">
+          1. Form ground beef patties, season with salt/pepper.
+          2. Grill to medium-rare (internal 135°F).
+          3. Toast brioche buns.
+          4. Spread secret sauce (mayo, ketchup, relish).
+          5. Layer lettuce, tomato, pickle, patty, cheese.
+          6. Serve immediately with fries.
+        </div>
+      </div>
+      <div class="detail-section">
+        <h3>🎥 Video Tutorial</h3>
+        <a href="https://www.youtube.com/watch?v=BX0OyreDkME" class="youtube-link" target="_blank">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="food-3" class="detail-panel">
+  <div class="detail-content">
+    <a href="#" class="detail-close">&times;</a>
+    <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=800&h=400&fit=crop" alt="Neapolitan Pizza">
+    <div class="detail-body">
+      <h2>Neapolitan Pizza</h2>
+      <div class="detail-origin">🇮🇹 Italy</div>
+      <div class="detail-price">$16.99</div>
+      <div class="detail-section">
+        <h3>📋 Ingredients</h3>
+        <ul>
+          <li>00 flour</li>
+          <li>San Marzano tomatoes</li>
+          <li>Fresh mozzarella di bufala</li>
+          <li>Fresh basil</li>
+          <li>Active dry yeast</li>
+          <li>Salt</li>
+          <li>Olive oil</li>
+        </ul>
+      </div>
+      <div class="detail-section">
+        <h3>👨‍🍳 Cooking Instructions</h3>
+        <div class="detail-steps">
+          1. Dissolve yeast in water, add 00 flour and salt.
+          2. Knead 10 minutes, rise 1 hour.
+          3. Hand-stretch dough to 12 inches.
+          4. Spread crushed San Marzano tomatoes.
+          5. Add mozzarella di bufala and fresh basil.
+          6. Bake in wood-fired oven at 900°F for 90 seconds.
+        </div>
+      </div>
+      <div class="detail-section">
+        <h3>🎥 Video Tutorial</h3>
+        <a href="https://www.youtube.com/watch?v=s3rC1G7z2gI" class="youtube-link" target="_blank">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="food-4" class="detail-panel">
+  <div class="detail-content">
+    <a href="#" class="detail-close">&times;</a>
+    <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&h=400&fit=crop" alt="Sushi Platter">
+    <div class="detail-body">
+      <h2>Sushi Platter</h2>
+      <div class="detail-origin">🇯🇵 Japan</div>
+      <div class="detail-price">$24.99</div>
+      <div class="detail-section">
+        <h3>📋 Ingredients</h3>
+        <ul>
+          <li>Sushi rice</li>
+          <li>Rice vinegar</li>
+          <li>Sugar</li>
+          <li>Salt</li>
+          <li>Fresh tuna</li>
+          <li>Fresh salmon</li>
+          <li>Nori sheets</li>
+          <li>Cucumber</li>
+          <li>Avocado</li>
+          <li>Wasabi</li>
+          <li>Pickled ginger</li>
+          <li>Soy sauce</li>
+        </ul>
+      </div>
+      <div class="detail-section">
+        <h3>👨‍🍳 Cooking Instructions</h3>
+        <div class="detail-steps">
+          1. Cook sushi rice with vinegar seasoning.
+          2. Prepare fish (tuna, salmon) by slicing against grain.
+          3. Shape rice for nigiri.
+          4. Press fish onto rice.
+          5. Roll maki with nori, rice, cucumber, avocado.
+          6. Slice with sharp knife.
+          7. Serve with wasabi, ginger, soy sauce.
+        </div>
+      </div>
+      <div class="detail-section">
+        <h3>🎥 Video Tutorial</h3>
+        <a href="https://www.youtube.com/watch?v=t9EPUhdavwA" class="youtube-link" target="_blank">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="food-5" class="detail-panel">
+  <div class="detail-content">
+    <a href="#" class="detail-close">&times;</a>
+    <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&h=400&fit=crop" alt="Tacos al Pastor">
+    <div class="detail-body">
+      <h2>Tacos al Pastor</h2>
+      <div class="detail-origin">🇲🇽 Mexico</div>
+      <div class="detail-price">$10.99</div>
+      <div class="detail-section">
+        <h3>📋 Ingredients</h3>
+        <ul>
+          <li>Pork shoulder</li>
+          <li>Dried chiles</li>
+          <li>Pineapple</li>
+          <li>Corn tortillas</li>
+          <li>White onions</li>
+          <li>Cilantro</li>
+          <li>Lime</li>
+          <li>Cumin</li>
+          <li>Oregano</li>
+          <li>Garlic</li>
+        </ul>
+      </div>
+      <div class="detail-section">
+        <h3>👨‍🍳 Cooking Instructions</h3>
+        <div class="detail-steps">
+          1. Marinate pork in chili and pineapple sauce.
+          2. Stack on vertical spit or skewers.
+          3. Grill with pineapple slices.
+          4. Shave off crispy edges.
+          5. Serve on warm corn tortillas.
+          6. Top with onions, cilantro, pineapple.
+        </div>
+      </div>
+      <div class="detail-section">
+        <h3>🎥 Video Tutorial</h3>
+        <a href="https://www.youtube.com/watch?v=9nOzBz8K5Zo" class="youtube-link" target="_blank">Watch on YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

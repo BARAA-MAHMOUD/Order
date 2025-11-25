@@ -1,0 +1,97 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-size: cover;
+  background: white;
+  background-position: center;
+  background-attachment: fixed;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+form {
+  background-color: rgb(187, 183, 183);
+  margin-top: 50px;
+  padding: 90px 60px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+}
+h1 {
+  text-shadow: 5px,5px,0px;
+  text-align: center;
+  color: #00796b;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  height: 20px;
+  padding: 10px 15px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+  color: #9ca3af;
+  font-size: 7px;
+}
+input[type="submit"],
+input[type="reset"] {
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 20PX;
+  padding: 12px 25px;
+  margin-top: 15px;
+  margin-right: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  box-shadow: 10px 10px 20px;
+}
+input[type="reset"] {
+  background-color: #ccc;
+  color: #333;
+  border-radius: 20PX;
+}
+input[type="submit"]:hover {
+  background-color: rgb(22, 22, 128);
+}
+input[type="reset"]:hover {
+  background-color: #b0b0b0;
+}
+.colum {
+  display: flex;
+  flex-direction: column;
+}
+div {
+  margin-bottom: 10px;
+}
+@media (max-width: 500px) {
+  form {
+    padding: 20px;
+  }
+}
